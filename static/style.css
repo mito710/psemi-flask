@@ -1,0 +1,102 @@
+/* 全体の基本設定 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    background-color: #f7f8fa;
+    color: #222;
+    line-height: 1.6;
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 1.6rem;
+}
+
+h2 {
+    margin: 0 0 8px;
+    font-size: 1.15rem;
+}
+
+p {
+    margin: 0 0 12px;
+}
+
+/* 新規作成フォーム */
+.form {
+    background: #fff;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+.form form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+/* タスクカード */
+.task {
+    background: #fff;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
+
+.task form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+/* 入力欄とボタン */
+label {
+    font-size: 0.9rem;
+}
+
+input[type="text"] {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+input[type="submit"],
+a[role="button"] {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+input[type="submit"] {
+    background-color: #2563eb;
+    color: #fff;
+}
+
+input[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+a[role="button"] {
+    background-color: #dc2626;
+    color: #fff;
+}
+
+a[role="button"]:hover {
+    background-color: #b91c1c;
+}
